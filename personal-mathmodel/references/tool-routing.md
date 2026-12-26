@@ -4,10 +4,10 @@
 
 | 功能 | 适合按需调用 | 集成规则 |
 | --- | --- | --- |
-| 题意、变量、模型与验证 | 2analysis-modeling、scientific-brainstorming、scientific-critical-thinking | 使用问题定义和风险判断；个人两轮讨论与交付合同优先，不启动上游全链 |
+| 题意、变量、模型与验证 | 2analysis-modeling、scientific-brainstorming、scientific-critical-thinking | 使用问题定义和风险判断；优先遵守逐问讨论与用户要求的交付范围，不启动上游全链 |
 | 真实计算与结果 | 3coding-visual | 实现确认路线、保存实际结果，遵每问两入口偏好；不套固定报告链 |
 | 论文图设计和检查 | nature-figure | 集中样式、实际尺寸、多面板对齐、字体与适用碰撞检查、矢量导出；工具未做检查不报通过 |
-| 文献发现、精读、引用 | nature-academic-search、paper-lookup、literature-review；关键单篇再nature-paper-xray、nature-ref-verifier | 首次实际检索按[学校接入规则](../../personal-mathmodel-modeling/references/institutional-library.md)询问或复用学校入口；采用六线与资格标准，读原文、定位证据，复用阅读卡 |
+| 文献发现、精读、引用 | nature-academic-search、paper-lookup、literature-review；关键单篇再nature-paper-xray、nature-ref-verifier | 需要机构资源时按[学校接入规则](../../personal-mathmodel-modeling/references/institutional-library.md)询问或复用学校入口；按争议选来源，用户要求六线时分别检索，读原文、定位证据，复用阅读卡 |
 | 正文获取 | nature-downloader | 沿用共享学校资源并核当次权限，用户本人登录；正文/SI选择不重复问，检查实际内容并保留失败路径 |
 | 写作与排版 | author-mathmodel-writing；nature-writing、nature-polishing、5writing按需 | 默认新LaTeX稿沿用个人当前论文模板；已有稿保留其引擎与工程，官方要求优先，不扩大至其他赛事布局 |
 | PDF和DOCX | pdf；documents仅有Word材料时 | 公式/图页定向渲染，整稿适用页面检查；不强迫双格式 |

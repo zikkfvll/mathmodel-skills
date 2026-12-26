@@ -1,7 +1,7 @@
 {
   "name": "mathmodel-skills",
-  "version": "1.0.0",
-  "date": "2026-11-03",
+  "version": "2.0.0",
+  "date": "2026-12-26",
   "modules": [
     "personal-mathmodel",
     "personal-mathmodel-modeling",
@@ -12,33 +12,33 @@
   "files": [
     {
       "path": "personal-mathmodel/SKILL.md",
-      "bytes": 5514,
-      "sha256": "88a31ef223d0dd0f964615d1b46d4bcccb2ee242e5799c2c3d54c886f4e10eb6"
+      "bytes": 5406,
+      "sha256": "ef9d27b5da1fd6582dd649fed63644782a3f82752e7ee65466ccf052e2d0cfe3"
     },
     {
       "path": "personal-mathmodel/agents/openai.yaml",
-      "bytes": 342,
-      "sha256": "4e508fc23136a61ef7112c30102f044460cffe3f663a1689a0887e387ec825bb"
+      "bytes": 328,
+      "sha256": "fc31806999f115c176b7b39de542265c075631df8758e728c8b2cc91c518da9d"
     },
     {
       "path": "personal-mathmodel/references/collaboration.md",
-      "bytes": 4422,
-      "sha256": "6c01e1cf23ab43514516cbf667b62b01b49d154a15490906e598b78aa2b7440e"
+      "bytes": 4052,
+      "sha256": "756ec96889c3e61bb6488ef72b0837852a9cb93437487cccd7975b276949cc3b"
     },
     {
       "path": "personal-mathmodel/references/execution-review.md",
-      "bytes": 3896,
-      "sha256": "8e1203e32585b1eb365224075f69e04c0cd813aa55c793dab16d9dc0732bae6f"
+      "bytes": 5141,
+      "sha256": "c0f8ee869ad04113b268f4e192a0a3895fdfdc002d6c1fbe42fb8908b6707e8c"
     },
     {
       "path": "personal-mathmodel/references/quick-start.md",
-      "bytes": 4301,
-      "sha256": "291e23d57493218f49ea22a3fbfea0b375e61e34ac3055066a5c176ba5d69144"
+      "bytes": 3071,
+      "sha256": "4a1485afa2de9f1e14cb038a36723ee1b42a1da29859e38af5cf8950c3e05e67"
     },
     {
       "path": "personal-mathmodel/references/shared-context.md",
-      "bytes": 2913,
-      "sha256": "bfda9a6914886c0c2242195bea9aa934ec1aa9035b21d5a2bf8ae65658e2acd1"
+      "bytes": 3027,
+      "sha256": "d258b51dcf7a12a854fdd355d44149e76c41e267349693cc37265ff4ef955ea8"
     },
     {
       "path": "personal-mathmodel/references/task-environment.md",
@@ -47,8 +47,8 @@
     },
     {
       "path": "personal-mathmodel/references/tool-routing.md",
-      "bytes": 3272,
-      "sha256": "a1242883cc6b7c681d051594aa0d53ba4bf87013960047eba208e073e83612fe"
+      "bytes": 3317,
+      "sha256": "1c3f60c446134cd934ad2bda3da19b0c7e25c3ff0d6b5684d1df991b0e4362c7"
     },
     {
       "path": "personal-mathmodel/scripts/check_environment.py",
@@ -57,13 +57,13 @@
     },
     {
       "path": "personal-mathmodel-modeling/SKILL.md",
-      "bytes": 5163,
-      "sha256": "101738426ef872d4b1be227a965b80e1094f708d4568e9a7d8eaa3023f9f51f8"
+      "bytes": 4919,
+      "sha256": "f49ec5c7d0edd455285d39921d7b89bf1c24c90b538e50ff5f79baf46e8e8566"
     },
     {
       "path": "personal-mathmodel-modeling/agents/openai.yaml",
-      "bytes": 324,
-      "sha256": "a3070b7888c376ef899fe549160bdcffc95ad714afa877a4bd34891597408385"
+      "bytes": 309,
+      "sha256": "f590c38cecfdd25873f1e7857105b150e7a91bb92b19a587c8ca4122937edcbc"
     },
     {
       "path": "personal-mathmodel-modeling/references/channels-snapshot-20261102.md",
@@ -72,23 +72,28 @@
     },
     {
       "path": "personal-mathmodel-modeling/references/channels.md",
-      "bytes": 4819,
-      "sha256": "9f08c138cefa51efef7be27b5eef32b76a7e508913d390239b8595ae20437328"
+      "bytes": 4798,
+      "sha256": "7a5c9f86e0fbe867eae7fdd05d4a6f11829ec6962db2c63eaa6ee7243df3756a"
+    },
+    {
+      "path": "personal-mathmodel-modeling/references/decision-tests.md",
+      "bytes": 5837,
+      "sha256": "bdb4c928582fe0c42d2f6e34ba3cf22a81cfb394d7fc2822e558d9cbad97b05e"
     },
     {
       "path": "personal-mathmodel-modeling/references/institutional-library.md",
-      "bytes": 4097,
-      "sha256": "134e2b97539b2c02cc0cf127a712c1fb2b7b5c3fa84624a83c5212d656b15f39"
+      "bytes": 4169,
+      "sha256": "5100f4c21454148e5c2de4ac1f481dfbb80f0bea764983dca4b3c46dd8dd240f"
     },
     {
       "path": "personal-mathmodel-modeling/references/method-reference.md",
-      "bytes": 8999,
-      "sha256": "22cac96db525c0b5bd652833eefc7f756552c073da1f35d393f9aaca673cc32a"
+      "bytes": 8984,
+      "sha256": "13e7c9aa809d4712ad275cad956b4feab05050f5924b81594f378a2d42e9139f"
     },
     {
       "path": "personal-mathmodel-modeling/references/research-literature.md",
-      "bytes": 7391,
-      "sha256": "18abf39a04dc017f779953caaed53aef9a85c0533a0114b8f64b4a01ec9c4266"
+      "bytes": 6294,
+      "sha256": "a2c5a7fa60cb0376da70c7cc1ec5c95517a4e6c015a08d76c667bfc426c0657e"
     },
     {
       "path": "personal-mathmodel-modeling/references/scientific-checks.md",
@@ -97,28 +102,28 @@
     },
     {
       "path": "personal-mathmodel-modeling/references/task-and-data.md",
-      "bytes": 4850,
-      "sha256": "eb90484438b1e2fdf8887c32a4660317fcd5323b86bc991810d2f94f2b9cd403"
+      "bytes": 4811,
+      "sha256": "7ae7591c0340593562015f2a72d54474c4c0879dda5e05dfe6295b900ba25af7"
     },
     {
       "path": "personal-mathmodel-coding/SKILL.md",
-      "bytes": 5485,
-      "sha256": "d62d7c2b256a604389c7b69a3f89a765a909cfa3492c7f96763dc81c18a810f3"
+      "bytes": 7056,
+      "sha256": "19da0f65465da57e5c28c6128e9f90017c72f8e9d6684b24f87f3ea736613171"
     },
     {
       "path": "personal-mathmodel-coding/agents/openai.yaml",
-      "bytes": 369,
-      "sha256": "a83376ca3b0b10d219cd274e74d6725b31a791ce130efd6ecadbdca7b27fe3b6"
+      "bytes": 331,
+      "sha256": "57f643ba490cbb1ed108831a94c4f24f32b418f997b0b98756f041a4720aec6d"
     },
     {
       "path": "author-mathmodel-writing/SKILL.md",
-      "bytes": 12973,
-      "sha256": "a6f0f858b646657bd6c2561d894fae9b8916d3cbcb8ac24b08db3023dbea9a54"
+      "bytes": 13487,
+      "sha256": "fcf9e5d3879355acdde12934d5805ecc30c2edf564de24d24d77bc014eecaf70"
     },
     {
       "path": "author-mathmodel-writing/agents/openai.yaml",
-      "bytes": 347,
-      "sha256": "2b4bf6607907983a9db72e482f68d33871474f6c3f546591c9015894934eb9a7"
+      "bytes": 324,
+      "sha256": "b72032fa4429375ab917d5cd093ff48aa54311ddc1cc338870d0ebad8ba7cd5c"
     },
     {
       "path": "author-mathmodel-writing/assets/current-paper-latex/NOTICE.md",
@@ -252,18 +257,18 @@
     },
     {
       "path": "author-mathmodel-writing/references/method-writing-study.md",
-      "bytes": 5222,
-      "sha256": "6855476552c89c091f65e0d7288de491620c076d4efc7f4505331f1b73081a0c"
+      "bytes": 4897,
+      "sha256": "8ca4a985300273cd9ee81f1cd8c0b821fabc09a347970aba75a071931f66e44c"
     },
     {
       "path": "author-mathmodel-writing/references/writing-example-collection.md",
-      "bytes": 3373,
-      "sha256": "6ae62b14ad4c121eb6d69b69ac8935926d8861d365aa10bfdd600be14c9b75f5"
+      "bytes": 3279,
+      "sha256": "76a3df74e58c40dd8872bfec98f56ea596ff06c3a329b4b9b8264d0391dba9b2"
     },
     {
       "path": "author-mathmodel-writing/references/writing-examples/cumcm-2024-geometry.md",
-      "bytes": 7633,
-      "sha256": "510eecd6093d1d644116c23a3667a966badca14f6ab43cd2da52fdcf3ae076df"
+      "bytes": 7604,
+      "sha256": "7463be6e8f2d05efb451414010e5c2b6a4261bb6181ab02b4d7e190d8899a006"
     },
     {
       "path": "author-mathmodel-writing/references/writing-examples/icml-2025-probability.md",
